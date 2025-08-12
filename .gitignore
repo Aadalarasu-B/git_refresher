@@ -1,0 +1,6 @@
+notes/
+.*todo*
+.DS_Store
+*.log
+*.tmp
+*.bak
